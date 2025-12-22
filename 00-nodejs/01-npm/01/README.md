@@ -1,0 +1,7 @@
+- ให้สร้าง Project ใหม่ขึ้นมาตั้งชื่ออะไรก็ได้
+- ให้ใช้คำสั่งเพื่อเริ่มใช้งาน package.json
+- ให้ install axios และ querystring
+- ให้ uninstall querystring
+- ให้ install nodemon แบบ dev dependency
+- สร้างไฟล์ index.js และเรียกใช้งานโดย nodemon แบบวิธี run script
+- ให้ uninstall dev dependency ทั้งหมด

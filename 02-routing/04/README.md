@@ -1,0 +1,14 @@
+- ให้สร้าง web server มี endpoint และ response ดังนี้
+  - GET /sum?a=2&b=6 ⇒ RESPONSE: { sum: 8 }
+  - GET /sum?a=1&b=4&c=… ⇒ RESPONSE: { sum: ผลรวมของทั้งหมด }
+  - GET /sum?arr=[1, 2, 4] ⇒ RESPONSE: { sum: 7 }
+- ให้สร้าง endpoint เพื่อกำหนด path parameter โดยมีเงื่อนไขดังนี้
+  - GET /sum/7/9 ⇒ path parameter คือ a = 7 และ b = 9
+  - POST /products/6740 ⇒ path parameter คือ id = 6740
+  - GET /users/9471/bookings/8673 ⇒ path parameter คือ id = 9471 และ bId = 8673
+- ให้เขียนโค้ดเพื่ออ่านข้อมูลใน request body ตาม endpoint ดังนี้
+  - GET /users ⇒ body มี id และ email
+  - POST /login ⇒ body มี email และ password
+  - PUT /products/:id ⇒ body มี name, price และ description
+  - DELETE /products ⇒ body มี productId
+- ให้ test แต่ละ endpoint โดยส่ง request body ผ่าน Postman

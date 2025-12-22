@@ -1,0 +1,7 @@
+- จากข้อมูลในไฟล์ country.json
+- ให้เขียนโค้ดเพื่อส่ง response ตาม endpoint ดังนี้
+  - GET /countries?region=Asia ⇒ response: { countries: [ object ของ country ที่ region เป็น Asia ] }
+  - GET /countries?nameinclude=land ⇒ response: { countries: [ object ของ country ที่ name มีคำว่า land ] }
+  - GET /countries?limit=10&offset=40 ⇒ response: { countries: [ object ของ country 10 อัน ตั้งแต่อันที่ 41 ] }
+- ให้สร้าง endpoint เพื่อกำหนด route parameter โดยมีเงื่อนไขดังนี้
+  - GET /countries/albania โดยกำหนดให้ค่า albania เป็น route parameter และตั้งชื่อว่า commonName ⇒ response: { country: object ของ country ที่มีชื่อ common name ตามค่าใน route parameter }

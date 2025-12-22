@@ -1,0 +1,5 @@
+- ให้สร้าง web server มี endpoint: GET / ผลลัพธ์ให้ render ไฟล์ home.html ภายในไฟล์มี tag <a>login</a> และ <a>register</a>
+- เมื่อ user click login ให้ redirect ไปที่ path /login และเมื่อ click register ให้ redirect ไปที่ path /register
+- path /login ให้ render ไฟล์ login.html ภายในไฟล์ให้สร้าง form login และมี button สำหรับ submit form เมื่อ submit form ให้ redirect ไปที่ /submit-login โดย method ใน form ให้ส่งแบบ post
+- path /register ให้ render ไฟล์ register.html ภายในไฟล์ให้สร้าง form register และมี button สำหรับ submit form เมื่อ submit form ให้ redirect ไปที่ /submit-register โดย method ใน form ให้ส่งแบบ post
+- path /submit-login และ /submit-register ให้ redirect ไปที่ path /

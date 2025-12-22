@@ -1,0 +1,13 @@
+- ให้เรียกใช้ middleware express.json ซึ่งเป็น built-in middleware ของ express
+- ให้เรียกใช้ middleware cors จาก library cors
+- ให้สร้าง middleware เพื่อจัดการ endpoint ที่ไม่เจอบน server โดยให้ส่ง response เป็น { message: 'path not found on this server' }
+- ให้สร้าง endpoint ดังนี้ โดยใช้ Router-level middleware
+  - GET /todos
+  - POST /todos
+  - PUT /todos/:todoId
+  - PATCH /todos/:todoId
+  - DELETE /todos/:todoId
+- แต่ละ endpoint ให้ส่ง response ในรูปแบบ JSON มีข้อมูลดังนี้
+  { message: 'GET todos' } โดยคำว่า ''GET'' ให้เปลี่ยนตาม HTTP Request Method
+- ให้สร้าง endpoint GET /dog และส่ง response เป็นรูป dog 1 รูป โดย รูป dog ให้ดึงข้อมูลจาก Dog API
+- ให้สร้าง Error-handling middleware เพื่อจัดการ error ที่อาจเกิดขึ้น

@@ -1,0 +1,4 @@
+- ให้สร้าง web server โดยใช้ express จากนั้นให้สร้าง folder ชื่อ public
+- ใน folder public ให้สร้าง folder ไว้เก็บรูปชื่อ images จากนั้นหารูปอะไรก็ได้มาใส่ใน folder นี้ โดยให้ชื่อเป็น img จากนั้นให้เขียนโค้ดเพื่อให้สามารถเข้าถึงไฟล์ img ตาม Endpoint ดังนี้
+  - GET /images/img.jpg
+  - GET /assets/images/img.jpg

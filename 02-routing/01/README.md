@@ -1,0 +1,4 @@
+- ให้สร้าง Endpoint: GET / และส่ง Response กลับไปเป็น tag <h2> มีข้อความว่า 'My First Web App using Express'
+- ให้สร้าง Endpoint: GET /่json และส่ง Response กลับไปในรูปแบบ JSON มีข้อมูลดังนี้ { title: 'My First Web App', message: 'Our Web App API' }
+- ให้สร้าง Endpoint: GET /redirect และให้ Response redirect ไปที่ https://google.com
+- หาก Endpoint ไม่ตรงดังที่กล่าวมาข้างต้น ให้ส่ง Response กลับไปเป็น tag <h1> มีข้อความว่า 'This page is not found' และมี Response status code เป็น 404

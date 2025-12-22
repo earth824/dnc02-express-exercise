@@ -1,0 +1,7 @@
+- ให้สร้าง web server มี endpoint และ response ดังนี้
+  - GET /todos ⇒ RESPONSE: { message: 'GET /todos success' }
+  - POST /todos ⇒ RESPONSE: { message: 'POST /todos success' }
+  - PUT /todos ⇒ RESPONSE: { message: 'PUT /todos success' }
+  - PATCH /todos ⇒ RESPONSE: { message: 'PATCH /todos success' }
+  - DELETE /todos ⇒ RESPONSE: { message: 'DELETE /todos success' }
+- นอกเหนือจาก endpoint ที่กำหนด ⇒ RESPONSE: { message: 'resource not found' }

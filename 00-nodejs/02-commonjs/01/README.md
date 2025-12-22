@@ -1,0 +1,4 @@
+- ให้สร้างไฟล์ index.js
+- ให้ import module fs ซึ่งเป็น built-in module ใน Node.js
+- ให้ install axios และ uuid
+- ให้ import axios และ uuid เข้ามาใช้งาน

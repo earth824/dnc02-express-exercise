@@ -1,0 +1,4 @@
+- ให้สร้าง Project ชื่อว่า hello-world
+- ให้ใช้ express สร้าง Web server
+- ให้ Server รอรับ Request ที่ Port 8888
+- สร้าง Endpoint GET /hello-world ให้มี Response: { message: 'Hello World' }
