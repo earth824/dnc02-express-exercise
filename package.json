@@ -1,0 +1,25 @@
+{
+  "name": "express-lab",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "routing01": "nodemon 02-routing/01/index.js",
+    "routing02": "nodemon 02-routing/02/index.js",
+    "routing03": "nodemon 02-routing/03/index.js",
+    "routing04": "nodemon 02-routing/04/index.js",
+    "routing05": "nodemon 02-routing/05/index.js",
+    "middleware01": "nodemon 03-middleware/01/index.js",
+    "staticfile01": "nodemon 04-static-file/01/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "type": "module"
+}
